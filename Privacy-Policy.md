@@ -1,6 +1,6 @@
 Privacy Policy
 
-This Virtual Smart Home Skill is the fork from Cornelius Suermann Virtual Smart Home from [Github](https://github.com/csuermann/node-red-contrib-virtual-smart-home). This fork version added additional device for internal usage. The free tier usage may have limited access. 
+This Virtual Smart Home Skill is the fork from Cornelius Suermann Virtual Smart Home from [Github](https://github.com/csuermann/node-red-contrib-virtual-smart-home). This fork version added additional device features for internal usage. The free tier usage may have limited access. 
 
 This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my services.
 
